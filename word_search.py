@@ -1,13 +1,20 @@
 import difflib
 import json
 import os
+import sys
 import tkinter as tk
 from tkinter import ttk, messagebox
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+if getattr(sys, 'frozen', False):
+    BASE_DIR = sys._MEIPASS
+    USER_DIR = os.path.dirname(sys.executable)
+else:
+    BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+    USER_DIR = BASE_DIR
+
 DATA_DIR = os.path.join(BASE_DIR, "data")
-CONFIG_FILE = os.path.join(BASE_DIR, "config.json")
-FAVORITES_FILE = os.path.join(BASE_DIR, "favorites.json")
+CONFIG_FILE = os.path.join(USER_DIR, "config.json")
+FAVORITES_FILE = os.path.join(USER_DIR, "favorites.json")
 
 DATA_FILES = [
     "01_prompt_commands.json",
