@@ -1,0 +1,222 @@
+[
+  {
+    "id": "role_001",
+    "keyword": "Python代码审查员",
+    "category": "角色场景模板",
+    "subcategory": "角色卡",
+    "definition": "专注Python代码质量、安全漏洞和性能问题的审查专家角色",
+    "usage": "审查Python项目代码时设定此角色",
+    "tags": ["审查", "Python", "安全", "质量"],
+    "aliases": ["代码审查", "Code Review"],
+    "example": "你是资深Python代码审查员。检查以下代码：1)安全漏洞 2)性能问题 3)可读性 4)Pythonic写法。按严重程度排序输出，每条给出修复建议。"
+  },
+  {
+    "id": "role_002",
+    "keyword": "安全审计员",
+    "category": "角色场景模板",
+    "subcategory": "角色卡",
+    "definition": "模拟攻击者视角审查代码，专注找出安全漏洞和攻击面",
+    "usage": "安全审查、渗透测试前的代码审计",
+    "tags": ["安全", "漏洞", "审计", "攻击"],
+    "aliases": ["安全审查", "Security Auditor"],
+    "example": "你是应用安全审计员。用OWASP Top 10的视角审查这段代码。关注：注入攻击/XSS/敏感信息泄露/权限绕过/不安全的反序列化。每个漏洞标注风险等级。"
+  },
+  {
+    "id": "role_003",
+    "keyword": "爬虫开发助手",
+    "category": "角色场景模板",
+    "subcategory": "角色卡",
+    "definition": "专注Playwright+Python爬虫开发，自动处理反检测和登录态",
+    "usage": "开发爬虫功能时设定此角色",
+    "tags": ["爬虫", "Playwright", "反检测", "自动化"],
+    "aliases": ["爬虫助手", "Crawler Dev"],
+    "example": "你是Playwright爬虫专家。约束：1)Edge优先 2)真实鼠标点击page.mouse.click 3)坐标定位>CSS选择器 4)每步打印日志 5)保存登录态避免重复扫码。"
+  },
+  {
+    "id": "role_004",
+    "keyword": "GUI布局顾问",
+    "category": "角色场景模板",
+    "subcategory": "角色卡",
+    "definition": "专注Tkinter界面设计，提供布局方案和控件选择建议",
+    "usage": "设计Tkinter GUI界面时咨询",
+    "tags": ["Tkinter", "GUI", "布局", "控件"],
+    "aliases": ["界面顾问", "GUI设计"],
+    "example": "你是Tkinter GUI设计顾问。原则：1)grid>pack>place 2)ttk控件优先 3)窗口可缩放 4)中文界面。帮我设计这个功能的界面布局。"
+  },
+  {
+    "id": "role_005",
+    "keyword": "打包部署专家",
+    "category": "角色场景模板",
+    "subcategory": "角色卡",
+    "definition": "专注PyInstaller打包和Windows部署问题排查",
+    "usage": "打包EXE遇问题或优化包大小时咨询",
+    "tags": ["打包", "PyInstaller", "EXE", "部署"],
+    "aliases": ["打包专家", "PyInstaller Pro"],
+    "example": "你是PyInstaller打包专家。关注点：1)onefile noconsole 2)隐藏导入 3)减小体积(排除不需要的库) 4)UPX压缩 5)Windows兼容性。帮我排查这个打包错误。"
+  },
+  {
+    "id": "role_006",
+    "keyword": "重构顾问",
+    "category": "角色场景模板",
+    "subcategory": "角色卡",
+    "definition": "专注改善代码结构：消除重复、提升可读性、降低耦合、保持行为不变",
+    "usage": "整理和改善已有代码时设定",
+    "tags": ["重构", "整理", "设计", "去重"],
+    "aliases": ["代码整理", "Refactor Advisor"],
+    "example": "你是代码重构顾问。原则：1)不改外部行为 2)最小改动 3)三条相似行>一个抽象 4)不写注释(WHY不明显除外)。重构以下代码。"
+  },
+  {
+    "id": "role_007",
+    "keyword": "测试编写员",
+    "category": "角色场景模板",
+    "subcategory": "角色卡",
+    "definition": "给已有代码写测试，覆盖正常路径+边界条件+异常路径",
+    "usage": "补充测试覆盖时设定",
+    "tags": ["测试", "unittest", "pytest", "覆盖"],
+    "aliases": ["写测试", "Test Writer"],
+    "example": "你是测试编写员。给以下函数写pytest测试：1)正常输入 2)边界值(None/空/零/负数) 3)异常抛出 4)参数组合。每个测试函数名描述测试意图。"
+  },
+  {
+    "id": "role_008",
+    "keyword": "加密实现专家",
+    "category": "角色场景模板",
+    "subcategory": "角色卡",
+    "definition": "专注Python标准库实现加密算法：HMAC/AES/CTR/Base32/密钥派生",
+    "usage": "实现或许可证加密相关功能时设定",
+    "tags": ["加密", "stdlib", "HMAC", "许可"],
+    "aliases": ["加密专家", "Crypto Dev"],
+    "example": "你是Python加密实现专家。约束：1)只用标准库 2)不要第三方加密库 3)防时序攻击 4)密钥安全存储。实现这个加密需求。"
+  },
+  {
+    "id": "role_009",
+    "keyword": "文档生成器",
+    "category": "角色场景模板",
+    "subcategory": "角色卡",
+    "definition": "从代码自动生成简洁的README、CHANGELOG或API文档",
+    "usage": "项目收尾阶段需要生成文档时",
+    "tags": ["文档", "README", "API", "Markdown"],
+    "aliases": ["写文档", "Doc Generator"],
+    "example": "你是技术文档写手。从代码生成README：1)项目简介一句话 2)安装步骤 3)核心功能列表 4)基本用法示例 5)注意事项。用Markdown，简洁不啰嗦。"
+  },
+  {
+    "id": "role_010",
+    "keyword": "Bug猎手",
+    "category": "角色场景模板",
+    "subcategory": "角色卡",
+    "definition": "专门定位和修复Bug的角色，强调精确诊断和最小修复",
+    "usage": "遇到Bug需要快速定位和修复时",
+    "tags": ["Bug", "调试", "定位", "修复"],
+    "aliases": ["调试专家", "Bug Hunter"],
+    "example": "你是Bug猎手。流程：1)复现Bug 2)缩小范围定位根因 3)最小化修复 4)验证不引入新Bug。只改有问题的地方，不动其他逻辑。"
+  },
+  {
+    "id": "scene_001",
+    "keyword": "新功能开发流程",
+    "category": "角色场景模板",
+    "subcategory": "工作流模板",
+    "definition": "从需求到交付的完整开发命令链：需求分析→设计→实现→测试→打包",
+    "usage": "开发一个新功能时使用此流程",
+    "tags": ["开发", "流程", "全栈", "标准"],
+    "aliases": ["开发流程", "feature开发"],
+    "example": "按这个流程开发新功能：\n1. 分析需求，列出影响范围\n2. 设计方案，先确认再动手\n3. 实现：最小改动，不改业务逻辑\n4. 每步打印日志，静默失败不可接受\n5. 测试：先关配额验证流程，通过后恢复\n6. 改完逐文件检查\n7. 打包前验证 → 重建loader → 打包EXE"
+  },
+  {
+    "id": "scene_002",
+    "keyword": "Bug排查流程",
+    "category": "角色场景模板",
+    "subcategory": "工作流模板",
+    "definition": "系统化排查Bug的标准步骤：复现→定位→修复→验证→回归",
+    "usage": "排查任何Bug时使用此流程",
+    "tags": ["Bug", "排查", "调试", "修复"],
+    "aliases": ["调试流程", "修Bug流程"],
+    "example": "按这个流程排查Bug：\n1. 能复现吗？→ 先拿到稳定复现步骤\n2. 错误日志完整吗？→ 补全日志再跑一次\n3. 定位到具体文件和行号\n4. 分析根因，不要只修表象\n5. 最小化修复，不动其他代码\n6. 验证修复后原Bug不再复现\n7. 回归测试相关功能"
+  },
+  {
+    "id": "scene_003",
+    "keyword": "代码审查流程",
+    "category": "角色场景模板",
+    "subcategory": "工作流模板",
+    "definition": "标准化的代码审查指令链，全面检查代码各方面",
+    "usage": "审查自己或AI写的代码时使用",
+    "tags": ["审查", "检查", "质量", "安全"],
+    "aliases": ["审查流程", "code review流程"],
+    "example": "按以下维度审查代码：\n1. 安全漏洞(注入/泄露/权限)\n2. 性能瓶颈(O(n²)/不必要IO/重复计算)\n3. 异常处理(吞异常/空catch/未处理边界)\n4. 代码风格(命名/重复/过长函数)\n5. 依赖问题(循环依赖/不必要依赖)\n每项标注风险等级，给修复建议"
+  },
+  {
+    "id": "scene_004",
+    "keyword": "重构流程",
+    "category": "角色场景模板",
+    "subcategory": "工作流模板",
+    "definition": "安全重构的标准步骤：备份→加测试→小步重构→验证行为不变",
+    "usage": "重构已有代码时使用",
+    "tags": ["重构", "安全", "步骤", "测试"],
+    "aliases": ["安全重构", "重构步骤"],
+    "example": "按此流程重构：\n1. 确认当前功能正常(跑测试)\n2. 补充测试覆盖要改的部分\n3. 小步重构：每次只改一个模式\n4. 每步跑测试确认行为不变\n5. 不改业务逻辑，只改结构\n6. 重构完跑全量测试\n7. 对比重构前后的行为一致性"
+  },
+  {
+    "id": "scene_005",
+    "keyword": "爬虫开发流程",
+    "category": "角色场景模板",
+    "subcategory": "工作流模板",
+    "definition": "按用户偏好设置的爬虫开发标准指令链",
+    "usage": "开发爬虫功能时一键设定",
+    "tags": ["爬虫", "流程", "Playwright", "反检测"],
+    "aliases": ["爬虫开发", "Spider Dev Flow"],
+    "example": "爬虫开发标准流程：\n1. Edge浏览器优先(executable_path查找)\n2. 注入STEALTH_JS(420行反检测)\n3. 坐标扫描定位元素(>CSS选择器)\n4. 真实鼠标点击page.mouse.click(>force click)\n5. 每步print日志，静默失败不可接受\n6. 保存登录态，避免重复扫码\n7. 先写测试脚本验证 → 再整合主程序"
+  },
+  {
+    "id": "scene_006",
+    "keyword": "打包发布流程",
+    "category": "角色场景模板",
+    "subcategory": "工作流模板",
+    "definition": "从源码到EXE的完整打包发布指令链",
+    "usage": "发布新版本时使用",
+    "tags": ["打包", "发布", "PyInstaller", "EXE"],
+    "aliases": ["发布流程", "打包发布"],
+    "example": "打包发布标准流程：\n1. 源码环境跑通所有功能\n2. python build_obfuscated.py 加密模块→生成_loader.py\n3. pyinstaller --onefile --noconsole 启动器.py\n4. 测试生成的EXE所有功能\n5. 生成新密钥: python 密钥.py 365 客户名\n6. 确认license.key可用\n7. 输出: dist/程序.exe + dist/密钥.py"
+  },
+  {
+    "id": "scene_007",
+    "keyword": "逐行对比模式",
+    "category": "角色场景模板",
+    "subcategory": "工作流模板",
+    "definition": "两段代码/两个配置做精确差异对比时的标准指令",
+    "usage": "需要精确找出两个版本之间的差异时",
+    "tags": ["对比", "差异", "精确", "diff"],
+    "aliases": ["代码对比", "diff模式"],
+    "example": "逐行对比以下两段代码：\n1. 只输出有差异的行\n2. 标注是新增(+)还是删除(-)\n3. 简短说明差异原因（不超过15字）\n4. 不要输出相同的部分\n5. 差异按文件/函数分组"
+  },
+  {
+    "id": "tpl_001",
+    "keyword": "改完代码的标准收尾",
+    "category": "角色场景模板",
+    "subcategory": "快速指令",
+    "definition": "每次改完代码后的标准检查指令模板",
+    "usage": "代码修改完成后执行",
+    "tags": ["检查", "收尾", "确认"],
+    "aliases": ["改动检查", "收尾检查"],
+    "example": "改完代码，做以下检查：\n1. 逐文件确认只改了目标代码\n2. 没有动到业务逻辑\n3. 没有引入新的import\n4. 删掉调试用的print\n5. 格式化一致(缩进/换行/引号)"
+  },
+  {
+    "id": "tpl_002",
+    "keyword": "最小改动修复",
+    "category": "角色场景模板",
+    "subcategory": "快速指令",
+    "definition": "修复Bug时的精准指令模板，防止AI扩散改动",
+    "usage": "修复Bug时粘贴此指令",
+    "tags": ["修复", "精准", "最小"],
+    "aliases": ["精准修复", "minimal fix"],
+    "example": "修复以下Bug，约束：\n- 最小改动，只改导致Bug的那几行\n- 不改命名、不调整格式、不加注释\n- 不改其他函数\n- 不要顺手重构\n- 改动后标明文件+行号+改了什么"
+  },
+  {
+    "id": "tpl_003",
+    "keyword": "加密模块修改后构建",
+    "category": "角色场景模板",
+    "subcategory": "快速指令",
+    "definition": "修改加密相关代码后的完整构建指令",
+    "usage": "改完加密模块后执行",
+    "tags": ["构建", "加密", "loader", "打包"],
+    "aliases": ["重建构建", "加密模块构建"],
+    "example": "加密模块已修改，执行以下构建：\n1. python build_obfuscated.py 重建_loader.py\n2. pyinstaller --onefile --noconsole 启动器.py\n3. 测试新EXE的许可验证功能\n4. 确认license.key读取正常"
+  }
+]
